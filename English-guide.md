@@ -1,0 +1,24 @@
+# Setup #
+
+* Download this file: keepalive.zip (available in this repository under Downloads).
+* Make sure that you have writing permissions on the installation folder of SQL Developer. To aquire them, launch this command (edit the path if necessary): ```sudo chmod -R o+w /opt/sqldeveloper```.
+* Open SQL Developer.
+* From the Help menu select Check for Updates.
+* Install the extension from local file, choosing the keepalive.zip you have already downloaded.
+* SQL Developer should ask to restart, say yes.
+* On restart, you should see a new icon in the toolbar (next to the Save all button). To verify that this is the correct icon, put the mouse pointer over it (the tooltip "keepalive" should appear).
+
+# Use #
+
+* The extension won't start automatically; a click on the icon is required to start it.
+* When the extension starts, the user has to input the desired timeout T in seconds. If by mistake the user does not insert a valid timeout (i.e. an integer greater than 59), T is set by default to 600.
+
+* Every T seconds, the query ```SELECT SYSDATE FROM DUAL;``` is sent on every open connection, in order to prevent it from closing.
+
+* To deactivate the keepalive extension, click the icon again.
+
+# Notes #
+
+* The extension has a log system, which informs the user about successful operations or errors that have occurred.
+* **WARNING** | When the extension writes its log, the focus is gained by the log window in SQL Developer, and this might interfere with the autocomplete functionality if the user is writing a query. However, the extension is thought to be used with medium timeout settings (e.g. T=600), and we think that one click every ten minutes to bring back the focus to the active document is acceptable.
+* **WARNING** | Some user have experienced a problem after installing the extension: they lost edits (renamings and groups) they had made to their connections. This might happen to you also.
