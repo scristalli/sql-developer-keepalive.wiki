@@ -7,6 +7,6 @@
 *Seleziona una lingua:*
 
 
-* [English](https://bitbucket.org/scristalli/sql-developer-4-keepalive/wiki/English%20guide)
+* [English](https://github.com/scristalli/SQL-Developer-4-keepalive/wiki/English-guide)
 
-* [Italiano](https://bitbucket.org/scristalli/sql-developer-4-keepalive/wiki/Guida%20italiano)
+* [Italiano](https://github.com/scristalli/SQL-Developer-4-keepalive/wiki/Guida-italiano)
