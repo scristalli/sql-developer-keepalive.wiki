@@ -1,6 +1,6 @@
 # Setup #
 
-* Download this file: keepalive.zip (available in this repository under Downloads).
+* Download this file: keepalive.zip (available in this repository under [Releases](https://github.com/scristalli/SQL-Developer-4-keepalive/releases)).
 * Make sure that you have writing permissions on the installation folder of SQL Developer. To aquire them, launch this command (edit the path if necessary): ```sudo chmod -R o+w /opt/sqldeveloper```.
 * Open SQL Developer.
 * From the Help menu select Check for Updates.
