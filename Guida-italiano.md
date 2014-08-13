@@ -1,6 +1,6 @@
 # Installazione #
 
-* Scaricare questo file: keepalive.zip (disponibile nei download del repository).
+* Scaricare questo file: keepalive.zip (disponibile nei [download](https://github.com/scristalli/SQL-Developer-4-keepalive/releases) del repository).
 * Assicurarsi di avere i permessi di scrittura sulla cartella di installazione di SQL Developer. Per acquisirli, lanciare il seguente comando (cambiando eventualmente la cartella di installazione in modo opportuno): ```sudo chmod -R o+w /opt/sqldeveloper```.
 
 * Aprire SQL Developer.
