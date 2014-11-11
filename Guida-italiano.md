@@ -20,5 +20,5 @@
 # Note #
 
 * Il plugin è dotato di un sistema di log che informa l'utente sulle operazioni compiute.
-* **ATTENZIONE** | La scrittura dei log da parte del plugin porta il focus sulla finestra dei log di SQL Developer, il che potrebbe interferire con la funzionalità di autocompletamento. Tuttavia, la extension è pensata per essere utilizzata con tempi medio-lunghi (es. T=600), e un click ogni 10 minuti per riportare il focus sul documento di lavoro non dovrebbe disturbare l'utente.
+* <s>**ATTENZIONE** | La scrittura dei log da parte del plugin porta il focus sulla finestra dei log di SQL Developer, il che potrebbe interferire con la funzionalità di autocompletamento. Tuttavia, la extension è pensata per essere utilizzata con tempi medio-lunghi (es. T=600), e un click ogni 10 minuti per riportare il focus sul documento di lavoro non dovrebbe disturbare l'utente.</s> **SISTEMATO NELLA RELEASE 1.2**
 * **ATTENZIONE** | Qualche utente ha segnalato la perdita di modifiche apportate alle connessioni (le rinomine e i raggruppamenti) a seguito dell'installazione dell'estensione. Questo non dovrebbe dipendere da un bug nel codice, ma avvisiamo ugualmente che potrebbe succedere.
