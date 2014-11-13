@@ -2,11 +2,12 @@
 
 * Download this file: keepalive.zip (available in this repository under [Releases](https://github.com/scristalli/SQL-Developer-4-keepalive/releases)).
 * Make sure that you have writing permissions on the installation folder of SQL Developer. To aquire them, launch this command (edit the path if necessary): ```sudo chmod -R o+w /opt/sqldeveloper```.
-* Open SQL Developer.
-* From the Help menu select Check for Updates.
-* Install the extension from local file, choosing the keepalive.zip you have already downloaded.
-* SQL Developer should ask to restart, say yes.
-* On restart, you should see a new icon in the toolbar (next to the Save all button). To verify that this is the correct icon, put the mouse pointer over it (the tooltip "keepalive" should appear).
+* SQL Developer 를 실행한다..
+* 도움말 -> 업데이트 확인 화면으로 이동.
+* 아래 쪽에 보면 로컬파일에서 설치를 선택후에 다운로드 받은 keepalive.zip 파일을 선택한다..
+* SQL Developer를 다시 시작해야한다.
+* 다시 시작하고나면 메뉴바아래 쪽에 텍그(?) 이미지가 추가 되어있다. 마우스 오버 했을때 keepalive 타이틀이 보인다.
+ 여기에서 시간을 설정해주면 된다.
 
 # Use #
 
