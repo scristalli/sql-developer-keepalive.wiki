@@ -10,3 +10,5 @@
 * [English](https://github.com/scristalli/SQL-Developer-4-keepalive/wiki/English-guide)
 
 * [Italiano](https://github.com/scristalli/SQL-Developer-4-keepalive/wiki/Guida-italiano)
+
+* [Korea](https://github.com/scristalli/SQL-Developer-4-keepalive/wiki/Guida-Korea)
