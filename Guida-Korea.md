@@ -1,7 +1,7 @@
 # Setup #
 
-* Download this file: keepalive.zip (available in this repository under [Releases](https://github.com/scristalli/SQL-Developer-4-keepalive/releases)).
-* Make sure that you have writing permissions on the installation folder of SQL Developer. To aquire them, launch this command (edit the path if necessary): ```sudo chmod -R o+w /opt/sqldeveloper```.
+* 파일을 다운로드 : keepalive.zip (available in this repository under [Releases](https://github.com/scristalli/SQL-Developer-4-keepalive/releases)).
+* 이부분은 안했는데 잘된다. -> Make sure that you have writing permissions on the installation folder of SQL Developer. To aquire them, launch this command (edit the path if necessary): ```sudo chmod -R o+w /opt/sqldeveloper```.
 * SQL Developer 를 실행한다..
 * 도움말 -> 업데이트 확인 화면으로 이동.
 * 아래 쪽에 보면 로컬파일에서 설치를 선택후에 다운로드 받은 keepalive.zip 파일을 선택한다..
