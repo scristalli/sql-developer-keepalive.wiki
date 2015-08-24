@@ -1,3 +1,11 @@
+# Building the extension (Linux) #
+* _If you are not interested in re-building the extension and only want to use it, please skip forward to section Setup._
+* Install the latest version of Oracle JDeveloper 12c.
+* Clone the repository.
+* Open "SQL Developer 4 keepalive.jws" with JDeveloper, upgrade its version if JDeveloper asks you to do so.
+* Build the project with the pre-loaded profile "JAR-Deploy", confirming the default options.
+* Launch the script "pack_extension.sh". The file keepalive.zip created by the script is the extension file that can be installed in SQLDeveloper.
+
 # Setup #
 
 * Download this file: keepalive.zip (available in this repository under [Releases](https://github.com/scristalli/SQL-Developer-4-keepalive/releases)).
