@@ -1,4 +1,4 @@
-**WARNING** | Some user have experienced a problem after installing the extension: they lost edits (renamings and groups) they had made to their connections. This might happen to you also; you should backup your `connections.xml` before installing this extension. (see [issue #19](//github.com/scristalli/SQL-Developer-4-keepalive/issues/19).
+**WARNING** | Some user have experienced a problem after installing the extension: they lost edits (renamings and groups) they had made to their connections. This might happen to you also; you should backup your `connections.xml` before installing this extension. (see [issue #19](//github.com/scristalli/SQL-Developer-4-keepalive/issues/19)).
 
 # Building the extension (Linux) #
 * _If you are not interested in re-building the extension and only want to use it, please skip forward to section Setup._
