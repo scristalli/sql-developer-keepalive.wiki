@@ -35,7 +35,7 @@ KEEPALIVE [11:29:39] INFO: Timeout set to 60 seconds.
 KEEPALIVE [11:29:39] INFO: keepalive started.
 KEEPALIVE [11:29:39] INFO: keepalive event triggered, scanning 11 connections...
 KEEPALIVE [11:29:39] DEBUG: The keepalive query returned: 2018-08-13
-KEEPALIVE [11:29:39] INFO: FAP_DEV%40FAP successfully kept alive!
+KEEPALIVE [11:29:39] INFO: TEST_CONNECTION successfully kept alive!
 KEEPALIVE [11:29:39] INFO: keepalive event finished, next event in 60 seconds.
 </pre>
 * <s>**WARNING** | When the extension writes its log, the focus is gained by the log window in SQL Developer, and this might interfere with the autocomplete functionality if the user is writing a query. However, the extension is thought to be used with medium timeout settings (e.g. T=600), and we think that one click every ten minutes to bring back the focus to the active document is acceptable.</s> **FIXED IN RELEASE 1.2**
